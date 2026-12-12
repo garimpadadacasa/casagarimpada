@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Casa Garimpada · Achadinhos de casa e cozinha</title>
 <meta name="description" content="Viu no vídeo? Digite o número e compre direto na Shopee. Achadinhos de casa e cozinha garimpados.">
-<meta name="theme-color" content="#2B2420">
+<meta name="theme-color" content="#F3EDE3">
 <meta property="og:title" content="Casa Garimpada · Achadinhos de casa e cozinha">
 <meta property="og:description" content="Viu no vídeo? Digite o número e compre direto na Shopee.">
 <meta property="og:type" content="website">
@@ -13,162 +13,280 @@
 <style>
   :root{
     --marrom:#2B2420; --dourado:#C7A24B; --salvia:#8FA58A; --madeira:#C9A27E;
-    --creme:#F3EDE3; --papel:#FFFFFF; --borda:#E9E1D1;
+    --creme:#F3EDE3; --papel:#FFFFFF; --borda:#E5DCCC;
     --laranja:#EE4D2D; --laranja-2:#CF3A1D;
-    --tinta:#2B2420; --cinza:#5B5B5B;
-    --raio:20px; --sombra:0 8px 24px rgba(43,36,32,.08);
+    --tinta:#2B2420; --cinza:#5B5B5B; --cinza-2:#6E5E48;
+    --raio:22px; --sombra:0 10px 30px rgba(43,36,32,.09);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--creme);color:var(--tinta);
-    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%;
-    -webkit-font-smoothing:antialiased}
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    -webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
   img{display:block;max-width:100%}
   button,input{font:inherit}
+  a{color:inherit}
+  .container{max-width:1180px;margin:0 auto;padding:0 16px}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  :focus-visible{outline:3px solid var(--marrom);outline-offset:3px}
 
-  /* Topo */
-  .topo{background:var(--marrom);color:#fff;padding:26px 20px 64px;text-align:center;position:relative;overflow:hidden}
-  .topo::after{content:"";position:absolute;inset:auto -40px -60px auto;width:220px;height:220px;border-radius:50%;
-    background:rgba(199,162,75,.14)}
-  .logo{display:inline-flex;align-items:center;gap:10px;font-size:25px;font-weight:850;letter-spacing:-.2px}
-  .logo svg{width:48px;height:48px;flex:none;border-radius:12px}
-  .logo b{color:var(--dourado)}
-  .chamada{margin:14px auto 0;font-size:22px;line-height:1.25;font-weight:800;max-width:320px}
-  .chamada span{background:var(--dourado);color:var(--tinta);padding:0 6px;border-radius:6px}
+  /* Cabecalho */
+  .cabecalho{background:var(--creme);border-bottom:1px solid var(--borda);position:relative;z-index:10}
+  .cabecalho .container{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:86px;gap:16px}
+  .menu{display:flex;gap:26px;align-items:center}
+  .menu a{font-size:12px;font-weight:750;letter-spacing:1.3px;text-transform:uppercase;text-decoration:none;color:var(--marrom);padding:6px 0}
+  .menu a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--dourado);text-decoration-thickness:2px}
+  .marca{display:flex;align-items:center;gap:10px;justify-self:center;text-decoration:none}
+  .marca svg{width:46px;height:46px;flex:none;border-radius:12px}
+  .marca strong{font-family:Georgia,"Times New Roman",serif;font-size:27px;font-weight:700;letter-spacing:-.4px;white-space:nowrap}
+  .acoes-topo{justify-self:end;display:flex;align-items:center;gap:8px}
+  .busca-topo{display:flex;align-items:center;gap:6px;background:var(--papel);border:1px solid var(--borda);border-radius:999px;padding:5px 6px 5px 16px}
+  .busca-topo input{border:0;background:none;width:168px;font-size:15px;color:var(--marrom);padding:7px 0;outline:none}
+  .busca-topo input::placeholder{color:#6E6759}
+  .busca-topo button{width:36px;height:36px;border:0;border-radius:50%;background:var(--marrom);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+  .busca-topo svg{width:17px;height:17px}
+  .abrir-busca{display:none;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;
+    border:1px solid var(--borda);background:var(--papel);color:var(--marrom);font-size:14px;font-weight:750;cursor:pointer}
+  .abrir-busca svg{width:17px;height:17px}
+  .abrir-busca span{white-space:nowrap}
 
-  main{max-width:980px;margin:0 auto;padding:0 14px 40px}
+  /* Hero */
+  .hero{max-width:1180px;margin:14px auto 0;padding:0 12px}
+  .hero-caixa{position:relative;border-radius:28px;overflow:hidden;background:var(--marrom);min-height:520px;display:flex;align-items:flex-end;isolation:isolate}
+  .hero-foto{position:absolute;inset:0;z-index:-2;background:linear-gradient(135deg,#4A3B2E,#2B2420)}
+  .hero-foto img{width:100%;height:100%;object-fit:cover;object-position:center;opacity:.9}
+  .hero-caixa::after{content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(180deg,rgba(27,22,18,.2) 0%,rgba(27,22,18,.55) 42%,rgba(27,22,18,.93) 100%)}
+  .hero-texto{position:relative;padding:30px 24px 40px;max-width:660px;color:var(--creme)}
+  .hero-eyebrow{margin:0 0 12px;font-size:11px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;color:var(--dourado)}
+  .hero h1{margin:0 0 14px;font-size:clamp(34px,6.2vw,58px);line-height:1.02;font-weight:800;letter-spacing:-1.6px}
+  .hero h1 em{display:block;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;letter-spacing:-1px;color:var(--dourado)}
+  .hero p{margin:0;font-size:clamp(16px,2.1vw,18px);line-height:1.45;max-width:440px;color:#F1EADD}
+  .hero-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .botao-ouro{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;
+    background:var(--dourado);color:var(--marrom);text-decoration:none;font-size:16px;font-weight:850}
+  .botao-ouro:hover{background:#D4B364}
+  .botao-vazio{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;
+    border:1.5px solid rgba(243,237,227,.55);color:var(--creme);text-decoration:none;font-size:16px;font-weight:700}
+  .hero-mini{position:absolute;right:26px;bottom:26px;background:rgba(243,237,227,.95);border:1px solid rgba(43,36,32,.08);
+    border-radius:18px;padding:15px 20px;min-width:168px;display:none;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+  .hero-mini small{display:block;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--cinza);margin-bottom:2px}
+  .hero-mini strong{display:block;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:42px;line-height:1;color:var(--marrom)}
+  .hero-mini span{display:block;margin-top:4px;font-size:13px;color:var(--marrom)}
 
-  /* Busca */
-  .busca{position:sticky;top:8px;z-index:5;max-width:560px;margin:-44px auto 14px;background:var(--papel);
-    border-radius:var(--raio);padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.12);border:1px solid var(--borda)}
-  .busca label{display:block;font-size:18px;font-weight:800;margin-bottom:10px}
-  .linha{display:flex;gap:10px}
+  /* Busca principal */
+  main{padding-bottom:8px}
+  .busca{position:sticky;top:10px;z-index:20;max-width:560px;margin:-26px auto 10px;background:var(--papel);
+    border:1px solid var(--borda);border-radius:20px;padding:10px;box-shadow:0 12px 30px rgba(43,36,32,.16)}
+  .linha{display:flex;gap:8px}
   .campo{position:relative;flex:1;min-width:0}
-  .campo span{position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:900;color:var(--cinza)}
-  .busca input{width:100%;font-size:30px;font-weight:900;padding:12px 12px 12px 52px;border-radius:14px;
-    border:2px solid var(--borda);background:#fff;color:var(--tinta);letter-spacing:1px}
-  .busca input::placeholder{color:#8A8277;font-weight:700}
-  .busca input:focus{outline:none;border-color:var(--marrom);box-shadow:0 0 0 4px var(--salvia)}
-  .busca button{min-width:96px;font-size:19px;font-weight:850;border:0;border-radius:14px;
-    background:var(--marrom);color:#fff;cursor:pointer}
+  .campo span{position:absolute;left:15px;top:50%;transform:translateY(-50%);font-size:18px;font-weight:900;color:var(--cinza)}
+  .busca input{width:100%;font-size:22px;font-weight:850;padding:10px 12px 10px 50px;border-radius:14px;
+    border:2px solid var(--borda);background:#fff;color:var(--marrom);letter-spacing:.3px}
+  .busca input::placeholder{color:#6E6759;font-weight:650;font-size:16px;letter-spacing:0}
+  .busca input:focus{outline:none;border-color:var(--marrom);box-shadow:0 0 0 4px rgba(143,165,138,.4)}
+  .busca button{min-width:88px;min-height:52px;font-size:17px;font-weight:850;border:0;border-radius:14px;background:var(--marrom);color:#fff;cursor:pointer}
   .busca button:active{transform:scale(.97)}
-  .aviso{display:none;margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#FFF3D6;border:1px solid #F1D38A;
-    font-size:17px;line-height:1.35}
-  .aviso.ok{background:var(--salvia);border-color:#BFD6C6}
-
-  /* Destaque em blocos (estilo vitrine) */
-  .destaque-hero{max-width:980px;margin:0 auto;padding:14px 14px 0;display:grid;grid-template-columns:1fr;gap:10px}
-  @media (min-width:640px){.destaque-hero{grid-template-columns:2fr 1fr;height:300px}}
-  .destaque-hero{border-radius:24px;margin-top:14px;overflow:hidden}
-  .cards{grid-auto-flow:column;grid-auto-columns:70%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
-  .cards::-webkit-scrollbar{display:none}
-  .card{scroll-snap-align:start}
-  @media (min-width:640px){.cards{grid-auto-columns:calc((100% - 32px)/3)}}
-  @media (min-width:940px){.cards{grid-template-columns:none;grid-auto-columns:calc((100% - 32px)/3)}}
-  .selo-pill{position:absolute;right:12px;top:14px;background:rgba(255,255,255,.9);color:var(--marrom);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--borda)}
-  .comprar{min-height:46px;font-size:17px;border-radius:999px;box-shadow:none}
-  .comprar:active{transform:scale(.98)}
-  .hero-bloco{border-radius:var(--raio);padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:var(--salvia)}
-  .hero-grande{background:var(--marrom);color:var(--creme)}
-  .hero-grande h2{margin:0;font-size:26px;line-height:1.15;font-weight:850}
-  .hero-grande h2 span{color:var(--dourado)}
-  .hero-grande p{margin:0;font-size:16px;color:var(--creme)}
-  .hero-botao{align-self:flex-start;margin-top:8px;background:var(--dourado);color:var(--tinta);text-decoration:none;font-weight:800;padding:10px 16px;border-radius:12px;font-size:16px}
-  .hero-tile{background:var(--madeira);color:var(--tinta)}
-  .hero-tile strong{font-size:26px;font-weight:900}
-  .hero-tile span{font-size:15px;font-weight:600}
-  .hero-escuro{background:var(--marrom);color:var(--creme)}
-  .secao-topo{max-width:980px;margin:22px auto 10px;padding:0 14px;display:flex;justify-content:space-between;align-items:baseline}
-  .secao-topo h2{margin:0;font-size:22px;font-weight:850}
-  .secao-topo a{color:var(--marrom);font-weight:700;font-size:15px}
+  .aviso{display:none;margin:8px 4px 2px;padding:10px 12px;border-radius:10px;background:#FBF0D2;border:1px solid #E8CE8A;
+    color:#3A2F1C;font-size:14px;line-height:1.35}
+  .aviso.ok{background:#E3EBDD;border-color:#B9CBB2;color:#233020}
 
   /* Passo a passo */
-  .passos{max-width:560px;margin:0 auto 18px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-  .passo{background:var(--salvia);border-radius:16px;padding:12px 8px;text-align:center;font-size:15px;line-height:1.3;font-weight:700;color:var(--tinta)}
-  .passo b{display:flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 auto 6px;border-radius:50%;
-    background:var(--marrom);color:var(--dourado);font-size:16px;font-weight:900}
+  .passos{max-width:560px;margin:0 auto 18px;padding:0 16px;display:flex;justify-content:center;align-items:center;gap:18px;
+    font-size:12.5px;line-height:1.3;font-weight:650;color:var(--cinza)}
+  .passos span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+  .passos b{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;
+    background:var(--marrom);color:var(--dourado);font-size:10px;font-weight:900;flex:none}
 
-  /* Filtros */
-  .filtros{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none;max-width:980px}
+  /* Secao de produtos */
+  .secao{max-width:1180px;margin:22px auto 0;padding:0 16px}
+  .secao-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px}
+  .secao-eyebrow{margin:0 0 4px;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--cinza-2)}
+  .secao h2{margin:0;font-size:clamp(26px,4.2vw,38px);line-height:1.08;font-weight:800;letter-spacing:-1px}
+  .secao h2 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;color:#7C5A28}
+  .link-todos{flex:none;border:0;background:none;padding:6px 0;color:var(--marrom);font-size:15px;font-weight:750;
+    text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--dourado);text-decoration-thickness:2px;cursor:pointer}
+  .filtros{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:none}
   .filtros::-webkit-scrollbar{display:none}
   .chip{flex:none;border:1.5px solid var(--borda);background:var(--papel);color:var(--tinta);border-radius:999px;
-    padding:10px 16px;font-size:16px;font-weight:700;cursor:pointer}
+    padding:9px 16px;font-size:14px;font-weight:700;cursor:pointer}
   .chip[aria-pressed="true"]{background:var(--marrom);border-color:var(--marrom);color:#fff}
-  .contagem{color:var(--cinza);font-size:15px;margin:0 2px 12px}
+  .contagem{color:var(--cinza);font-size:14px;margin:0 2px 12px}
 
-  /* Cards */
-  .cards{display:grid;grid-template-columns:1fr;gap:16px}
-  @media (min-width:640px){.cards{grid-template-columns:1fr 1fr}}
-  @media (min-width:940px){.cards{grid-template-columns:1fr 1fr 1fr}}
-  .card{background:var(--papel);border-radius:var(--raio);overflow:hidden;border:1px solid var(--borda);
-    box-shadow:var(--sombra);scroll-margin-top:190px;display:flex;flex-direction:column;transition:box-shadow .2s}
-  .card.destaque{box-shadow:0 0 0 5px var(--dourado),var(--sombra)}
+  /* Trilha de cards */
+  .moldura{position:relative}
+  .cards{display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:14px;overflow-x:auto;
+    scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  @media (min-width:640px){.cards{grid-auto-columns:45%}}
+  @media (min-width:940px){.cards{grid-auto-columns:calc((100% - 42px)/4)}}
+  .cards.grade{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));overflow:visible;padding-bottom:6px}
+  .seta{position:absolute;top:36%;width:44px;height:44px;border-radius:50%;border:1px solid var(--borda);background:var(--papel);
+    color:var(--marrom);display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(43,36,32,.16);cursor:pointer;z-index:3}
+  .seta svg{width:18px;height:18px}
+  .seta.esq{left:-8px}
+  .seta.dir{right:-8px}
+  @media (min-width:940px){.seta{display:flex}}
+  .moldura.modo-grade .seta{display:none}
+
+  .card{scroll-snap-align:start;background:var(--papel);border:1px solid var(--borda);border-radius:20px;overflow:hidden;
+    display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(43,36,32,.06);scroll-margin-top:190px;transition:box-shadow .2s}
+  .card:hover{box-shadow:var(--sombra)}
+  .card.destaque{box-shadow:0 0 0 4px var(--dourado),var(--sombra)}
   .foto{position:relative;display:block;aspect-ratio:1/1;background:#EFE8DA}
+  .foto-link{display:block;width:100%;height:100%}
   .foto img{width:100%;height:100%;object-fit:cover}
-  .num{position:absolute;left:12px;top:12px;background:var(--dourado);color:var(--tinta);font-weight:950;
-    font-size:28px;line-height:1;height:46px;display:flex;align-items:center;padding:0 14px;border-radius:14px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
-  .novo{position:absolute;right:12px;top:14px;background:var(--marrom);color:#fff;font-size:14px;font-weight:800;
-    padding:6px 10px;border-radius:999px}
-  .info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1;border-top:3px solid var(--madeira)}
-  .cat{font-size:14px;font-weight:700;color:var(--marrom);text-transform:uppercase;letter-spacing:.5px}
-  .nome{font-size:19px;font-weight:750;line-height:1.3;margin:0}
-  .prova{font-size:16px;color:var(--cinza);margin:0}
-  .prova strong{color:var(--tinta)}
-  .acoes{margin-top:auto;display:grid;gap:8px}
-  .comprar{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;border-radius:16px;
-    background:var(--laranja);color:#fff;text-decoration:none;font-size:21px;font-weight:850;box-shadow:0 4px 0 var(--laranja-2)}
-  .comprar:active{transform:translateY(2px);box-shadow:0 2px 0 var(--laranja-2)}
-  .whats{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:14px;
-    background:#fff;border:1.5px solid var(--borda);color:var(--tinta);text-decoration:none;font-size:17px;font-weight:700}
-  .whats svg{width:22px;height:22px}
+  .num{position:absolute;left:12px;top:12px;height:46px;display:flex;align-items:center;padding:0 14px;border-radius:14px;
+    background:var(--dourado);color:var(--marrom);font-size:25px;font-weight:900;line-height:1;
+    box-shadow:0 4px 12px rgba(0,0,0,.2)}
+  .novo{position:absolute;right:12px;top:12px;background:rgba(43,36,32,.92);color:#fff;font-size:10px;font-weight:800;
+    letter-spacing:1.2px;text-transform:uppercase;padding:7px 10px;border-radius:999px}
+  .info{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .cat{font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--cinza-2)}
+  .nome{margin:0;font-size:17px;line-height:1.32;font-weight:700;min-height:44px}
+  .prova{margin:0;font-size:14px;color:var(--cinza)}
+  .prova strong{color:var(--marrom)}
+  .acoes{margin-top:auto;display:flex;gap:8px;align-items:center}
+  .comprar{flex:1;min-height:50px;padding:0 10px;border-radius:999px;background:var(--laranja);color:#fff;text-decoration:none;
+    display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;font-weight:850}
+  .comprar:hover{background:var(--laranja-2)}
+  .comprar:active{transform:scale(.98)}
+  .whats-foto{position:absolute;right:12px;bottom:12px;width:42px;height:42px;border-radius:50%;
+    background:rgba(255,255,255,.95);border:1px solid rgba(43,36,32,.1);box-shadow:0 3px 10px rgba(0,0,0,.14);
+    display:flex;align-items:center;justify-content:center;text-decoration:none;z-index:2}
+  .whats-foto svg{width:21px;height:21px}
 
-  /* Carregando */
-  .esqueleto{border-radius:var(--raio);background:linear-gradient(100deg,#EFE8DA 40%,#F7F2E8 50%,#EFE8DA 60%);
-    background-size:200% 100%;animation:brilho 1.2s infinite;height:460px}
+  /* Esqueleto e vazio */
+  .esqueleto{border-radius:20px;background:linear-gradient(100deg,#EFE8DA 40%,#F8F3EA 50%,#EFE8DA 60%);
+    background-size:200% 100%;animation:brilho 1.2s infinite;height:380px}
   @keyframes brilho{to{background-position:-200% 0}}
   @media (prefers-reduced-motion:reduce){.esqueleto{animation:none} html{scroll-behavior:auto}}
-  .vazio{grid-column:1/-1;text-align:center;color:var(--cinza);font-size:18px;padding:30px 10px}
+  .vazio{grid-column:1/-1;text-align:center;color:var(--cinza);font-size:17px;padding:34px 10px}
 
-  /* Confiança e rodapé */
-  .confianca{max-width:560px;margin:26px auto 0;background:var(--papel);border:1px solid var(--borda);border-radius:var(--raio);
-    padding:18px;display:grid;gap:12px}
-  .confianca p{margin:0;display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.4}
-  .confianca i{font-style:normal;font-size:22px;line-height:1}
-  footer{text-align:center;color:var(--cinza);font-size:14px;padding:22px 18px 40px;line-height:1.5}
-  .subir{position:fixed;right:16px;bottom:18px;width:54px;height:54px;border-radius:50%;border:0;background:var(--marrom);
-    color:#fff;font-size:24px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:none;cursor:pointer}
+  /* Faixa */
+  .faixa{max-width:1180px;margin:40px auto 0;padding:0 16px}
+  .faixa-caixa{position:relative;border-radius:26px;overflow:hidden;background:var(--marrom);min-height:250px;display:flex;align-items:center;isolation:isolate}
+  .faixa-caixa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .faixa-caixa::after{content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(90deg,rgba(27,22,18,.92) 0%,rgba(27,22,18,.7) 48%,rgba(27,22,18,.25) 100%)}
+  .faixa-txt{position:relative;max-width:520px;padding:32px 26px;color:var(--creme)}
+  .faixa-txt small{display:block;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--dourado);margin-bottom:8px}
+  .faixa-txt h2{margin:0 0 8px;font-size:clamp(24px,3.6vw,34px);line-height:1.12;font-weight:800;letter-spacing:-.8px}
+  .faixa-txt p{margin:0 0 18px;font-size:16px;line-height:1.45;color:#F1EADD}
+
+  /* Confianca e rodape */
+  .confianca{max-width:720px;margin:34px auto 0;background:var(--papel);border:1px solid var(--borda);border-radius:var(--raio);
+    padding:6px 20px;display:grid}
+  .confianca p{margin:0;padding:14px 0;display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45;color:var(--cinza)}
+  .confianca p + p{border-top:1px solid var(--borda)}
+  .confianca b{color:var(--marrom)}
+  .confianca i{font-style:normal;font-size:22px;line-height:1.2}
+  footer{text-align:center;color:var(--cinza);font-size:13px;padding:26px 18px 44px;line-height:1.55}
+  footer b{color:var(--marrom)}
+  .subir{position:fixed;right:16px;bottom:18px;width:52px;height:52px;border-radius:50%;border:0;background:var(--marrom);
+    color:#fff;font-size:22px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:none;cursor:pointer;z-index:15}
   .subir.on{display:block}
-  :focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+
+  @media (min-width:820px){
+    .hero-caixa{min-height:560px}
+    .hero-texto{padding:48px 52px 54px}
+    .hero-mini{display:block}
+    .busca{padding:22px 24px}
+  }
+  @media (max-width:900px){
+    .cabecalho .container{grid-template-columns:1fr auto;min-height:74px}
+    .menu{display:none}
+    .marca{justify-self:start}
+    .marca svg{width:40px;height:40px}
+    .marca strong{font-size:22px}
+    .busca-topo{display:none}
+    .abrir-busca{display:inline-flex}
+  }
+  @media (max-width:640px){
+    .busca{position:relative;top:auto}
+  }
+  @media (max-width:520px){
+    .hero{padding:0 10px;margin-top:10px}
+    .hero-caixa{min-height:400px;border-radius:22px}
+    .hero-texto{padding:24px 20px 50px}
+    .hero h1{font-size:32px}
+    .abrir-busca{width:46px;height:46px;min-height:0;padding:0;justify-content:center}
+    .abrir-busca span{display:none}
+    .busca{margin:-22px 12px 8px;padding:8px}
+    .busca input{font-size:18px;padding:9px 10px 9px 44px}
+    .busca input::placeholder{font-size:14px}
+    .campo span{left:12px;font-size:15px}
+    .busca button{min-width:76px;min-height:48px;font-size:15px}
+    .passos{padding:0 12px;margin-bottom:14px;font-size:11.5px;gap:12px}
+    .secao{padding:0 12px}
+    .secao-topo{align-items:center}
+    .cards{grid-auto-columns:82%}
+    .faixa{padding:0 12px}
+  }
+  @media (max-width:360px){
+    .hero .botao-vazio{display:none}
+    .hero h1{font-size:29px}
+    .hero-texto{padding-bottom:42px}
+    .abrir-busca{width:42px;height:42px}
+  }
 </style>
 </head>
 <body>
-<header class="topo">
-  <div class="logo" aria-label="Casa Garimpada">
-    <svg width="48" height="48" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="180" fill="#2B2420"/><path d="M524.926 551.227H424.784C424.074 542.941 422.18 535.425 419.102 528.678C416.143 521.93 412 516.13 406.673 511.277C401.465 506.305 395.132 502.518 387.675 499.913C380.217 497.191 371.754 495.83 362.284 495.83C345.712 495.83 331.685 499.854 320.203 507.903C308.839 515.953 300.198 527.494 294.28 542.527C288.48 557.56 285.58 575.612 285.58 596.682C285.58 618.936 288.539 637.579 294.457 652.612C300.494 667.527 309.195 678.772 320.558 686.348C331.922 693.805 345.594 697.534 361.574 697.534C370.688 697.534 378.856 696.41 386.077 694.161C393.297 691.793 399.571 688.419 404.898 684.04C410.224 679.66 414.545 674.393 417.859 668.237C421.292 661.964 423.6 654.92 424.784 647.108L524.926 647.818C523.742 663.206 519.422 678.891 511.965 694.871C504.507 710.732 493.913 725.411 480.182 738.905C466.569 752.281 449.701 763.053 429.578 771.22C409.455 779.388 386.077 783.472 359.443 783.472C326.062 783.472 296.115 776.31 269.599 761.987C243.203 747.664 222.31 726.594 206.922 698.777C191.652 670.96 184.017 636.928 184.017 596.682C184.017 556.199 191.83 522.108 207.455 494.409C223.08 466.592 244.15 445.581 270.665 431.376C297.18 417.053 326.773 409.892 359.443 409.892C382.407 409.892 403.536 413.029 422.831 419.303C442.125 425.576 459.053 434.75 473.612 446.824C488.172 458.779 499.891 473.517 508.768 491.036C517.646 508.554 523.032 528.618 524.926 551.227ZM790.865 534.892C789.327 528.618 786.9 523.114 783.586 518.379C780.271 513.526 776.128 509.442 771.157 506.128C766.303 502.695 760.622 500.15 754.111 498.493C747.719 496.717 740.676 495.83 732.982 495.83C716.41 495.83 702.265 499.795 690.546 507.726C678.945 515.657 670.068 527.08 663.912 541.994C657.875 556.909 654.857 574.902 654.857 595.972C654.857 617.278 657.757 635.508 663.557 650.659C669.357 665.811 677.998 677.411 689.48 685.46C700.962 693.509 715.226 697.534 732.272 697.534C747.305 697.534 759.793 695.344 769.736 690.964C779.798 686.585 787.314 680.37 792.286 672.321C797.257 664.272 799.743 654.802 799.743 643.912L816.789 645.688H733.692V575.375H894.914V625.801C894.914 658.945 887.871 687.295 873.784 710.851C859.817 734.288 840.522 752.281 815.901 764.828C791.398 777.257 763.285 783.472 731.561 783.472C696.168 783.472 665.096 775.955 638.344 760.922C611.592 745.889 590.7 724.464 575.667 696.646C560.752 668.829 553.294 635.744 553.294 597.392C553.294 567.326 557.852 540.692 566.966 517.491C576.199 494.291 588.983 474.7 605.319 458.72C621.654 442.622 640.534 430.489 661.959 422.321C683.384 414.035 706.348 409.892 730.851 409.892C752.395 409.892 772.4 412.97 790.865 419.125C809.45 425.162 825.844 433.803 840.049 445.048C854.372 456.175 865.913 469.374 874.672 484.643C883.432 499.913 888.758 516.663 890.652 534.892H790.865Z" fill="#C7A24B"/><path d="M191.5 322.5L540 200.5L888.5 322.5H191.5Z" fill="#C7A24B" stroke="#C7A24B" stroke-width="28" stroke-linejoin="round"/></svg>
-    <span>Casa <b>Garimpada</b></span>
+
+<header class="cabecalho">
+  <div class="container">
+    <nav class="menu" aria-label="Menu">
+      <a href="#cards">Achadinhos</a>
+      <a href="#como">Como funciona</a>
+    </nav>
+
+    <a class="marca" href="#" aria-label="Casa Garimpada, início">
+      <svg viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="180" fill="#2B2420"/><path d="M524.926 551.227H424.784C424.074 542.941 422.18 535.425 419.102 528.678C416.143 521.93 412 516.13 406.673 511.277C401.465 506.305 395.132 502.518 387.675 499.913C380.217 497.191 371.754 495.83 362.284 495.83C345.712 495.83 331.685 499.854 320.203 507.903C308.839 515.953 300.198 527.494 294.28 542.527C288.48 557.56 285.58 575.612 285.58 596.682C285.58 618.936 288.539 637.579 294.457 652.612C300.494 667.527 309.195 678.772 320.558 686.348C331.922 693.805 345.594 697.534 361.574 697.534C370.688 697.534 378.856 696.41 386.077 694.161C393.297 691.793 399.571 688.419 404.898 684.04C410.224 679.66 414.545 674.393 417.859 668.237C421.292 661.964 423.6 654.92 424.784 647.108L524.926 647.818C523.742 663.206 519.422 678.891 511.965 694.871C504.507 710.732 493.913 725.411 480.182 738.905C466.569 752.281 449.701 763.053 429.578 771.22C409.455 779.388 386.077 783.472 359.443 783.472C326.062 783.472 296.115 776.31 269.599 761.987C243.203 747.664 222.31 726.594 206.922 698.777C191.652 670.96 184.017 636.928 184.017 596.682C184.017 556.199 191.83 522.108 207.455 494.409C223.08 466.592 244.15 445.581 270.665 431.376C297.18 417.053 326.773 409.892 359.443 409.892C382.407 409.892 403.536 413.029 422.831 419.303C442.125 425.576 459.053 434.75 473.612 446.824C488.172 458.779 499.891 473.517 508.768 491.036C517.646 508.554 523.032 528.618 524.926 551.227ZM790.865 534.892C789.327 528.618 786.9 523.114 783.586 518.379C780.271 513.526 776.128 509.442 771.157 506.128C766.303 502.695 760.622 500.15 754.111 498.493C747.719 496.717 740.676 495.83 732.982 495.83C716.41 495.83 702.265 499.795 690.546 507.726C678.945 515.657 670.068 527.08 663.912 541.994C657.875 556.909 654.857 574.902 654.857 595.972C654.857 617.278 657.757 635.508 663.557 650.659C669.357 665.811 677.998 677.411 689.48 685.46C700.962 693.509 715.226 697.534 732.272 697.534C747.305 697.534 759.793 695.344 769.736 690.964C779.798 686.585 787.314 680.37 792.286 672.321C797.257 664.272 799.743 654.802 799.743 643.912L816.789 645.688H733.692V575.375H894.914V625.801C894.914 658.945 887.871 687.295 873.784 710.851C859.817 734.288 840.522 752.281 815.901 764.828C791.398 777.257 763.285 783.472 731.561 783.472C696.168 783.472 665.096 775.955 638.344 760.922C611.592 745.889 590.7 724.464 575.667 696.646C560.752 668.829 553.294 635.744 553.294 597.392C553.294 567.326 557.852 540.692 566.966 517.491C576.199 494.291 588.983 474.7 605.319 458.72C621.654 442.622 640.534 430.489 661.959 422.321C683.384 414.035 706.348 409.892 730.851 409.892C752.395 409.892 772.4 412.97 790.865 419.125C809.45 425.162 825.844 433.803 840.049 445.048C854.372 456.175 865.913 469.374 874.672 484.643C883.432 499.913 888.758 516.663 890.652 534.892H790.865Z" fill="#C7A24B"/><path d="M191.5 322.5L540 200.5L888.5 322.5H191.5Z" fill="#C7A24B" stroke="#C7A24B" stroke-width="28" stroke-linejoin="round"/></svg>
+      <strong>Casa Garimpada</strong>
+    </a>
+
+    <div class="acoes-topo">
+      <form class="busca-topo" id="busca-topo" role="search">
+        <label class="sr" for="numero-topo">Número do produto</label>
+        <input id="numero-topo" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Buscar Nº">
+        <button type="submit" aria-label="Buscar número">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        </button>
+      </form>
+      <button class="abrir-busca" id="abrir-busca" type="button" aria-label="Buscar por número">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <span>Buscar Nº</span>
+      </button>
+    </div>
   </div>
-  <p class="chamada">Viu no vídeo? Digite o <span>número</span> e compre na Shopee</p>
 </header>
 
-<section class="destaque-hero" aria-label="Destaques">
-  <div class="hero-bloco hero-grande">
-    <h2>Achadinhos de <span>casa e cozinha</span></h2>
-    <p>Garimpados um a um. Cada número é um produto.</p>
-    <a href="#cards" class="hero-botao">Ver achadinhos</a>
-  </div>
-  <div class="hero-bloco hero-tile">
-    <strong>Nº</strong>
-    <span>Digite o número do vídeo</span>
+<section class="hero" aria-label="Destaque">
+  <div class="hero-caixa">
+    <div class="hero-foto" id="hero-foto" aria-hidden="true"></div>
+    <div class="hero-texto">
+      <p class="hero-eyebrow">Curadoria de casa e cozinha</p>
+      <h1>Achadinhos de casa e cozinha <em>escolhidos a dedo</em></h1>
+      <p>Viu no vídeo? Digite o número do produto e compre direto na Shopee, sem sair do caminho.</p>
+      <div class="hero-acoes">
+        <a class="botao-ouro" href="#cards">Ver achadinhos <span aria-hidden="true">↓</span></a>
+        <a class="botao-vazio" href="#como">Como funciona</a>
+      </div>
+    </div>
+    <div class="hero-mini" aria-hidden="true">
+      <small>No ar agora</small>
+      <strong id="qtd-hero">06</strong>
+      <span>achadinhos garimpados</span>
+    </div>
   </div>
 </section>
 
 <main>
   <form class="busca" id="busca" autocomplete="off" role="search">
-    <label for="numero">Qual o número do vídeo?</label>
+    <label class="sr" for="numero">Número do vídeo</label>
     <div class="linha">
       <div class="campo"><span aria-hidden="true">Nº</span>
-        <input id="numero" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="12" aria-describedby="aviso">
+        <input id="numero" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Número do vídeo" aria-describedby="aviso">
       </div>
       <button type="submit">Achar</button>
     </div>
@@ -176,19 +294,48 @@
   </form>
 
   <div class="passos" aria-label="Como comprar">
-    <div class="passo"><b>1</b>Digite o número.</div>
-    <div class="passo"><b>2</b>Toque em Comprar.</div>
+    <span><b>1</b> Digite o número</span>
+    <span><b>2</b> Compre na Shopee</span>
   </div>
 
-  <div class="secao-topo"><h2>Achadinhos novos</h2><a href="#cards">Ver todos</a></div>
-  <nav class="filtros" id="filtros" aria-label="Filtrar por categoria"></nav>
-  <p class="contagem" id="contagem" aria-live="polite"></p>
+  <section class="secao" aria-labelledby="titulo-produtos">
+    <div class="secao-topo">
+      <div>
+        <p class="secao-eyebrow">Seleção da casa ✦</p>
+        <h2 id="titulo-produtos">Achadinhos <em>novos</em></h2>
+      </div>
+      <button class="link-todos" id="ver-todos" type="button" aria-expanded="false">Ver todos</button>
+    </div>
 
-  <section class="cards" id="cards" aria-label="Produtos">
-    <div class="esqueleto"></div><div class="esqueleto"></div>
+    <nav class="filtros" id="filtros" aria-label="Filtrar por categoria"></nav>
+    <p class="contagem" id="contagem" aria-live="polite"></p>
+
+    <div class="moldura" id="moldura">
+      <button class="seta esq" id="seta-esq" type="button" aria-label="Ver produtos anteriores">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <section class="cards" id="cards" aria-label="Produtos">
+        <div class="esqueleto"></div><div class="esqueleto"></div>
+      </section>
+      <button class="seta dir" id="seta-dir" type="button" aria-label="Ver próximos produtos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
   </section>
 
-  <section class="confianca" aria-label="Como funciona">
+  <div class="faixa">
+    <div class="faixa-caixa">
+      <img id="faixa-foto" alt="" loading="lazy">
+      <div class="faixa-txt">
+        <small>Do vídeo para a sua casa</small>
+        <h2>Cada achadinho tem um número.</h2>
+        <p>Acha o seu, confere na Shopee e compra com a Garantia Shopee.</p>
+        <a class="botao-ouro" href="#busca" id="ir-busca">Buscar meu número</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="confianca" id="como" aria-label="Como funciona">
     <p><i>🛡️</i><span>A compra é feita <b>dentro da Shopee</b>, com a Garantia Shopee: o vendedor só recebe quando você confirma que o produto chegou.</span></p>
     <p><i>📱</i><span>Se você tem o app da Shopee, o produto abre direto nele.</span></p>
     <p><i>🔎</i><span>Cada produto é escolhido pelas avaliações e vendas de quem já comprou.</span></p>
@@ -196,7 +343,7 @@
 </main>
 
 <footer>
-  Links de afiliado: a Casa Garimpada pode receber comissão, sem custo extra para você.<br>
+  Links de afiliado: a <b>Casa Garimpada</b> pode receber comissão, sem custo extra para você.<br>
   Preço, frete e estoque são os da Shopee no momento da compra.
 </footer>
 
@@ -206,12 +353,14 @@
 (function () {
   'use strict';
 
-  var DIAS_NOVO = 3;
   var el = function (id) { return document.getElementById(id); };
-  var cardsEl = el('cards'), avisoEl = el('aviso'), filtrosEl = el('filtros'), contagemEl = el('contagem');
-  var input = el('numero');
+  var cardsEl = el('cards'), molduraEl = el('moldura'), avisoEl = el('aviso'), filtrosEl = el('filtros'), contagemEl = el('contagem');
+  var buscaEl = el('busca'), input = el('numero'), inputTopo = el('numero-topo');
+  var verTodosEl = el('ver-todos'), setaEsq = el('seta-esq'), setaDir = el('seta-dir');
   var produtos = [];
   var categoriaAtiva = 'Todos';
+  var gradeAberta = false;
+  var numeroNovo = null;
 
   // Só aceita links da Shopee: um erro no JSON nunca vira link para outro site.
   var linkSeguro = function (url) {
@@ -239,11 +388,6 @@
     return n + ' vendidos';
   };
 
-  var ehNovo = function (data) {
-    var t = Date.parse(data);
-    return Number.isFinite(t) && (Date.now() - t) < DIAS_NOVO * 86400000;
-  };
-
   var iconeWhats = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/><path fill="#fff" d="M17.3 14.6c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1l-.9 1.1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3Z"/></svg>';
 
   var criarCard = function (p) {
@@ -254,26 +398,39 @@
     card.className = 'card';
     card.id = 'n' + p.numero;
 
-    var foto = document.createElement('a');
+    var foto = document.createElement('div');
     foto.className = 'foto';
-    foto.href = link;
-    foto.rel = 'nofollow sponsored noopener';
-    foto.setAttribute('aria-label', 'Abrir o produto número ' + p.numero + ' na Shopee');
+
+    var fotoLink = document.createElement('a');
+    fotoLink.className = 'foto-link';
+    fotoLink.href = link;
+    fotoLink.rel = 'nofollow sponsored noopener';
+    fotoLink.setAttribute('aria-label', 'Abrir o produto número ' + p.numero + ' na Shopee');
     var img = document.createElement('img');
     img.src = imagemSegura(p.imagem);
     img.alt = p.nome;
     img.loading = 'lazy';
     img.referrerPolicy = 'no-referrer';
+    img.addEventListener('error', function () { img.style.visibility = 'hidden'; });
     var num = document.createElement('span');
     num.className = 'num';
     num.textContent = 'Nº ' + p.numero;
-    foto.append(img, num);
-    if (ehNovo(p.data)) {
+    fotoLink.append(img, num);
+    if (p.numero === numeroNovo) {
       var novo = document.createElement('span');
       novo.className = 'novo';
       novo.textContent = 'Novo';
-      foto.appendChild(novo);
+      fotoLink.appendChild(novo);
     }
+
+    var whats = document.createElement('a');
+    whats.className = 'whats-foto';
+    whats.target = '_blank';
+    whats.rel = 'noopener';
+    whats.setAttribute('aria-label', 'Compartilhar o Nº ' + p.numero + ' no WhatsApp');
+    whats.href = 'https://wa.me/?text=' + encodeURIComponent('Olha esse achadinho (Nº ' + p.numero + '): ' + p.nome + ' ' + link);
+    whats.innerHTML = iconeWhats;
+    foto.append(fotoLink, whats);
 
     var info = document.createElement('div');
     info.className = 'info';
@@ -306,14 +463,8 @@
     botao.className = 'comprar';
     botao.href = link;
     botao.rel = 'nofollow sponsored noopener';
-    botao.innerHTML = 'Comprar na Shopee <span aria-hidden="true">→</span>';
-    var whats = document.createElement('a');
-    whats.className = 'whats';
-    whats.target = '_blank';
-    whats.rel = 'noopener';
-    whats.href = 'https://wa.me/?text=' + encodeURIComponent('Olha esse achadinho (Nº ' + p.numero + '): ' + p.nome + ' ' + link);
-    whats.innerHTML = iconeWhats + 'Mandar no WhatsApp';
-    acoes.append(botao, whats);
+    botao.textContent = 'Comprar na Shopee';
+    acoes.appendChild(botao);
     info.appendChild(acoes);
 
     card.append(foto, info);
@@ -358,20 +509,31 @@
     });
   };
 
+  var rolarParaCentro = function (alvo) {
+    if (gradeAberta) return;
+    var trilha = cardsEl.getBoundingClientRect();
+    var carta = alvo.getBoundingClientRect();
+    var destino = cardsEl.scrollLeft + (carta.left - trilha.left) - (trilha.width - carta.width) / 2;
+    cardsEl.scrollTo({ left: Math.max(0, destino), behavior: 'smooth' });
+  };
+
   var irPara = function (texto) {
     var n = parseInt(String(texto).replace(/\D/g, ''), 10);
     document.querySelectorAll('.card.destaque').forEach(function (c) { c.classList.remove('destaque'); });
-    if (!n) { mostrarAviso('Digite só o número que aparece no vídeo. Exemplo: 12'); return; }
-    if (categoriaAtiva !== 'Todos' && !document.getElementById('n' + n)) {
-      categoriaAtiva = 'Todos'; desenharFiltros(); desenharCards();
+    if (!n) { mostrarAviso('Digite só o número que aparece no vídeo. Exemplo: 5'); return; }
+    if (categoriaAtiva !== 'Todos') {
+      categoriaAtiva = 'Todos';
+      desenharFiltros();
+      desenharCards();
     }
     var alvo = document.getElementById('n' + n);
     if (!alvo) { mostrarAviso('Não achamos o Nº ' + n + '. Confira o número no vídeo ou veja todos os achadinhos abaixo.'); return; }
     mostrarAviso('Achamos! É só tocar no botão laranja do Nº ' + n + '.', true);
     alvo.classList.add('destaque');
+    rolarParaCentro(alvo);
     // Desconta a altura da caixa de busca fixa para o número do produto não ficar escondido.
-    var folga = el('busca').offsetHeight + 24;
-    window.scrollTo({ top: alvo.getBoundingClientRect().top + window.scrollY - folga });
+    var folga = buscaEl.offsetHeight + 24;
+    window.scrollTo({ top: alvo.getBoundingClientRect().top + window.scrollY - folga, behavior: 'smooth' });
   };
 
   el('busca').addEventListener('submit', function (e) {
@@ -380,9 +542,61 @@
     irPara(input.value);
   });
 
+  el('busca-topo').addEventListener('submit', function (e) {
+    e.preventDefault();
+    input.value = inputTopo.value;
+    inputTopo.blur();
+    irPara(inputTopo.value);
+  });
+
+  el('abrir-busca').addEventListener('click', function () {
+    input.focus({ preventScroll: true });
+    buscaEl.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+
+  el('ir-busca').addEventListener('click', function (e) {
+    e.preventDefault();
+    input.focus({ preventScroll: true });
+    buscaEl.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+
+  verTodosEl.addEventListener('click', function () {
+    gradeAberta = !gradeAberta;
+    cardsEl.classList.toggle('grade', gradeAberta);
+    molduraEl.classList.toggle('modo-grade', gradeAberta);
+    verTodosEl.textContent = gradeAberta ? 'Ver menos' : 'Ver todos';
+    verTodosEl.setAttribute('aria-expanded', String(gradeAberta));
+    if (!gradeAberta) cardsEl.scrollLeft = 0;
+  });
+
+  var passo = function () {
+    var c = cardsEl.querySelector('.card');
+    return c ? c.getBoundingClientRect().width + 14 : 280;
+  };
+  setaEsq.addEventListener('click', function () { cardsEl.scrollBy({ left: -passo() * 2, behavior: 'smooth' }); });
+  setaDir.addEventListener('click', function () { cardsEl.scrollBy({ left: passo() * 2, behavior: 'smooth' }); });
+
   var subir = el('subir');
   window.addEventListener('scroll', function () { subir.classList.toggle('on', window.scrollY > 900); }, { passive: true });
-  subir.addEventListener('click', function () { window.scrollTo({ top: 0 }); input.focus(); });
+  subir.addEventListener('click', function () { window.scrollTo({ top: 0 }); });
+
+  var porImagem = function (id, produto) {
+    var alvo = el(id);
+    if (!alvo || !produto) return;
+    var src = imagemSegura(produto.imagem);
+    if (!src) return;
+    if (alvo.tagName === 'IMG') {
+      alvo.src = src;
+      alvo.alt = '';
+    } else {
+      var img = document.createElement('img');
+      img.src = src;
+      img.alt = '';
+      img.loading = 'eager';
+      img.referrerPolicy = 'no-referrer';
+      alvo.appendChild(img);
+    }
+  };
 
   fetch('produtos.json', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
@@ -390,6 +604,19 @@
       produtos = (Array.isArray(dados) ? dados : [])
         .filter(function (p) { return p && Number.isInteger(p.numero) && p.nome && p.link; })
         .sort(function (a, b) { return b.numero - a.numero; });
+
+      // Selo "Novo" só para o item com a data mais recente do JSON.
+      var datas = produtos.map(function (p) { return Date.parse(p.data); }).filter(Number.isFinite);
+      if (datas.length) {
+        var maisRecente = Math.max.apply(null, datas);
+        var novo = produtos.find(function (p) { return Date.parse(p.data) === maisRecente; });
+        numeroNovo = novo ? novo.numero : null;
+      }
+
+      porImagem('hero-foto', produtos.find(function (p) { return p.numero === 5; }) || produtos.find(function (p) { return p.numero === 2; }) || produtos[0]);
+      porImagem('faixa-foto', produtos.find(function (p) { return p.numero === 3; }) || produtos[0]);
+      el('qtd-hero').textContent = String(produtos.length).padStart(2, '0');
+
       desenharFiltros();
       desenharCards();
       // Endereço com #12 já abre no produto 12 (útil para mandar no WhatsApp).
