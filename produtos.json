@@ -68,5 +68,15 @@
   "data": "2026-12-12",
   "nota": 4.8,
   "vendidos": 100000
+ },
+ {
+  "numero": 8,
+  "nome": "Garrafa térmica de café Aladdin de 1 litro",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lu-moprpbyv14hvd2.webp",
+  "link": "https://s.shopee.com.br/7VIfM2SUDF",
+  "categoria": "Utensílios",
+  "data": "2026-12-12",
+  "nota": 4.8,
+  "vendidos": 228
  }
 ]
