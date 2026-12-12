@@ -78,5 +78,49 @@
   "data": "2026-12-12",
   "nota": 4.8,
   "vendidos": 228
+ },
+ {
+  "numero": 9,
+  "nome": "Porta Temperos Profissional Giratório Potes Vidro com Tampa Dosadora Condimentos",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lk-mmadej7e1gjk24.webp",
+  "link": "https://s.shopee.com.br/5LEAm41CZI",
+  "categoria": "Cozinha",
+  "data": "2026-12-12",
+  "nota": 4.9,
+  "vendidos": 20000,
+  "preco": 29.9
+ },
+ {
+  "numero": 12,
+  "nome": "Escorredor de louça inox para 16 pratos com porta talher inox",
+  "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lynz6x74da1xc6.webp",
+  "link": "https://s.shopee.com.br/40iormogSw",
+  "categoria": "Cozinha",
+  "data": "2026-12-12",
+  "nota": 4.9,
+  "vendidos": 10000,
+  "preco": 89.98
+ },
+ {
+  "numero": 13,
+  "nome": "Escorredor de Louças em Aço Carbono para Cozinha, pratos, tigelas e talheres",
+  "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820mb-mm169cfa5s7b72.webp",
+  "link": "https://s.shopee.com.br/1Cg6SydOl",
+  "categoria": "Cozinha",
+  "data": "2026-12-12",
+  "nota": 4.8,
+  "vendidos": 10000,
+  "preco": 82.71
+ },
+ {
+  "numero": 14,
+  "nome": "Porta Detergente Dispenser Inox com Porta Esponja",
+  "imagem": "https://down-aka-br.img.susercontent.com/sg-11134201-825zn-mlrs8xzl3abk12.webp",
+  "link": "https://s.shopee.com.br/7KzGq0HUPE",
+  "categoria": "Cozinha",
+  "data": "2026-12-12",
+  "nota": 5.0,
+  "vendidos": 117,
+  "preco": 37.9
  }
 ]
