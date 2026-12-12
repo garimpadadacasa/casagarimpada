@@ -57,6 +57,23 @@
     font-size:17px;line-height:1.35}
   .aviso.ok{background:var(--salvia);border-color:#BFD6C6}
 
+  /* Destaque em blocos (estilo vitrine) */
+  .destaque-hero{max-width:980px;margin:0 auto;padding:14px 14px 0;display:grid;grid-template-columns:1fr;gap:10px}
+  @media (min-width:640px){.destaque-hero{grid-template-columns:2fr 1fr 1fr;height:260px}}
+  .hero-bloco{border-radius:var(--raio);padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:var(--salvia)}
+  .hero-grande{background:var(--marrom);color:var(--creme)}
+  .hero-grande h2{margin:0;font-size:26px;line-height:1.15;font-weight:850}
+  .hero-grande h2 span{color:var(--dourado)}
+  .hero-grande p{margin:0;font-size:16px;color:var(--creme)}
+  .hero-botao{align-self:flex-start;margin-top:8px;background:var(--dourado);color:var(--tinta);text-decoration:none;font-weight:800;padding:10px 16px;border-radius:12px;font-size:16px}
+  .hero-tile{background:var(--madeira);color:var(--tinta)}
+  .hero-tile strong{font-size:26px;font-weight:900}
+  .hero-tile span{font-size:15px;font-weight:600}
+  .hero-escuro{background:var(--marrom);color:var(--creme)}
+  .secao-topo{max-width:980px;margin:22px auto 10px;padding:0 14px;display:flex;justify-content:space-between;align-items:baseline}
+  .secao-topo h2{margin:0;font-size:22px;font-weight:850}
+  .secao-topo a{color:var(--marrom);font-weight:700;font-size:15px}
+
   /* Passo a passo */
   .passos{max-width:560px;margin:0 auto 18px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
   .passo{background:var(--salvia);border-radius:16px;padding:12px 8px;text-align:center;font-size:15px;line-height:1.3;font-weight:700;color:var(--tinta)}
@@ -125,6 +142,22 @@
   <p class="chamada">Viu no vídeo? Digite o <span>número</span> e compre na Shopee</p>
 </header>
 
+<section class="destaque-hero" aria-label="Destaques">
+  <div class="hero-bloco hero-grande">
+    <h2>Achadinhos de <span>casa e cozinha</span></h2>
+    <p>Garimpados um a um. Cada número é um produto.</p>
+    <a href="#cards" class="hero-botao">Ver achadinhos</a>
+  </div>
+  <div class="hero-bloco hero-tile">
+    <strong>Nº</strong>
+    <span>Digite o número do vídeo</span>
+  </div>
+  <div class="hero-bloco hero-tile hero-escuro">
+    <strong>2 passos</strong>
+    <span>Digite o número. Toque em Comprar.</span>
+  </div>
+</section>
+
 <main>
   <form class="busca" id="busca" autocomplete="off" role="search">
     <label for="numero">Qual o número do vídeo?</label>
@@ -142,6 +175,7 @@
     <div class="passo"><b>2</b>Toque em Comprar.</div>
   </div>
 
+  <div class="secao-topo"><h2>Achadinhos novos</h2><a href="#cards">Ver todos</a></div>
   <nav class="filtros" id="filtros" aria-label="Filtrar por categoria"></nav>
   <p class="contagem" id="contagem" aria-live="polite"></p>
 
