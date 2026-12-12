@@ -104,33 +104,20 @@
   .secao-eyebrow{margin:0 0 4px;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--cinza-2)}
   .secao h2{margin:0;font-size:clamp(26px,4.2vw,38px);line-height:1.08;font-weight:800;letter-spacing:-1px}
   .secao h2 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;color:#7C5A28}
-  .link-todos{flex:none;border:0;background:none;padding:6px 0;color:var(--marrom);font-size:15px;font-weight:750;
-    text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--dourado);text-decoration-thickness:2px;cursor:pointer}
   .filtros{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:none}
   .filtros::-webkit-scrollbar{display:none}
   .chip{flex:none;border:1.5px solid var(--borda);background:var(--papel);color:var(--tinta);border-radius:999px;
     padding:9px 16px;font-size:14px;font-weight:700;cursor:pointer}
   .chip[aria-pressed="true"]{background:var(--marrom);border-color:var(--marrom);color:#fff}
-  .contagem{color:var(--cinza);font-size:14px;margin:0 2px 12px}
+  .contagem{flex:none;margin:0 0 2px;color:var(--cinza);font-size:13px;font-weight:650;white-space:nowrap}
 
-  /* Trilha de cards */
-  .moldura{position:relative}
-  .cards{display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:14px;overflow-x:auto;
-    scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:none}
-  .cards::-webkit-scrollbar{display:none}
-  @media (min-width:640px){.cards{grid-auto-columns:45%}}
-  @media (min-width:940px){.cards{grid-auto-columns:calc((100% - 42px)/4)}}
-  .cards.grade{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));overflow:visible;padding-bottom:6px}
-  .seta{position:absolute;top:36%;width:44px;height:44px;border-radius:50%;border:1px solid var(--borda);background:var(--papel);
-    color:var(--marrom);display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(43,36,32,.16);cursor:pointer;z-index:3}
-  .seta svg{width:18px;height:18px}
-  .seta.esq{left:-8px}
-  .seta.dir{right:-8px}
-  @media (min-width:940px){.seta{display:flex}}
-  .moldura.modo-grade .seta{display:none}
+  /* Biblioteca de cards */
+  .cards{display:grid;grid-template-columns:1fr;gap:18px;padding:4px 2px 8px}
+  @media (min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media (min-width:940px){.cards{grid-template-columns:repeat(3,1fr)}}
 
-  .card{scroll-snap-align:start;background:var(--papel);border:1px solid var(--borda);border-radius:20px;overflow:hidden;
-    display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(43,36,32,.06);scroll-margin-top:190px;transition:box-shadow .2s}
+  .card{background:var(--papel);border:1px solid var(--borda);border-radius:20px;overflow:hidden;
+    display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(43,36,32,.06);scroll-margin-top:150px;transition:box-shadow .2s,transform .2s}
   .card:hover{box-shadow:var(--sombra)}
   .card.destaque{box-shadow:0 0 0 4px var(--dourado),var(--sombra)}
   .foto{position:relative;display:block;aspect-ratio:1/1;background:#EFE8DA}
@@ -139,8 +126,8 @@
   .num{position:absolute;left:12px;top:12px;height:46px;display:flex;align-items:center;padding:0 14px;border-radius:14px;
     background:var(--dourado);color:var(--marrom);font-size:25px;font-weight:900;line-height:1;
     box-shadow:0 4px 12px rgba(0,0,0,.2)}
-  .novo{position:absolute;right:12px;top:12px;background:rgba(43,36,32,.92);color:#fff;font-size:10px;font-weight:800;
-    letter-spacing:1.2px;text-transform:uppercase;padding:7px 10px;border-radius:999px}
+  .etiqueta{position:absolute;right:12px;top:12px;background:rgba(43,36,32,.92);color:#fff;font-size:10px;font-weight:800;
+    letter-spacing:1.1px;text-transform:uppercase;padding:7px 10px;border-radius:999px}
   .info{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
   .cat{font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--cinza-2)}
   .nome{margin:0;font-size:17px;line-height:1.32;font-weight:700;min-height:44px}
@@ -181,8 +168,14 @@
   .confianca p + p{border-top:1px solid var(--borda)}
   .confianca b{color:var(--marrom)}
   .confianca i{font-style:normal;font-size:22px;line-height:1.2}
-  footer{text-align:center;color:var(--cinza);font-size:13px;padding:26px 18px 44px;line-height:1.55}
-  footer b{color:var(--marrom)}
+  footer{padding:30px 18px 44px}
+  .selo-seguro{max-width:540px;margin:0 auto;display:flex;align-items:center;gap:12px;text-align:left;
+    background:var(--papel);border:1px solid var(--borda);border-radius:16px;padding:14px 18px}
+  .cadeado{flex:none;width:40px;height:40px;border-radius:50%;background:var(--creme);color:var(--marrom);
+    display:flex;align-items:center;justify-content:center}
+  .cadeado svg{width:20px;height:20px}
+  .selo-seguro b{display:block;font-size:14px;color:var(--marrom)}
+  .selo-seguro span{display:block;font-size:12.5px;line-height:1.35;color:var(--cinza)}
   .subir{position:fixed;right:16px;bottom:18px;width:52px;height:52px;border-radius:50%;border:0;background:var(--marrom);
     color:#fff;font-size:22px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:none;cursor:pointer;z-index:15}
   .subir.on{display:block}
@@ -219,8 +212,8 @@
     .busca button{min-width:76px;min-height:48px;font-size:15px}
     .passos{padding:0 12px;margin-bottom:14px;font-size:11.5px;gap:12px}
     .secao{padding:0 12px}
-    .secao-topo{align-items:center}
-    .cards{grid-auto-columns:82%}
+    .secao-topo{align-items:flex-end}
+    .cards{gap:14px}
     .faixa{padding:0 12px}
   }
   @media (max-width:360px){
@@ -304,23 +297,14 @@
         <p class="secao-eyebrow">Seleção da casa ✦</p>
         <h2 id="titulo-produtos">Achadinhos <em>novos</em></h2>
       </div>
-      <button class="link-todos" id="ver-todos" type="button" aria-expanded="false">Ver todos</button>
+      <p class="contagem" id="contagem" aria-live="polite"></p>
     </div>
 
     <nav class="filtros" id="filtros" aria-label="Filtrar por categoria"></nav>
-    <p class="contagem" id="contagem" aria-live="polite"></p>
 
-    <div class="moldura" id="moldura">
-      <button class="seta esq" id="seta-esq" type="button" aria-label="Ver produtos anteriores">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-      </button>
-      <section class="cards" id="cards" aria-label="Produtos">
-        <div class="esqueleto"></div><div class="esqueleto"></div>
-      </section>
-      <button class="seta dir" id="seta-dir" type="button" aria-label="Ver próximos produtos">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </button>
-    </div>
+    <section class="cards" id="cards" aria-label="Produtos">
+      <div class="esqueleto"></div><div class="esqueleto"></div><div class="esqueleto"></div>
+    </section>
   </section>
 
   <div class="faixa">
@@ -339,12 +323,20 @@
     <p><i>🛡️</i><span>A compra é feita <b>dentro da Shopee</b>, com a Garantia Shopee: o vendedor só recebe quando você confirma que o produto chegou.</span></p>
     <p><i>📱</i><span>Se você tem o app da Shopee, o produto abre direto nele.</span></p>
     <p><i>🔎</i><span>Cada produto é escolhido pelas avaliações e vendas de quem já comprou.</span></p>
+    <p><i>🤝</i><span>A <b>Casa Garimpada</b> pode receber comissão da Shopee, sem custo extra para você.</span></p>
   </section>
 </main>
 
 <footer>
-  Links de afiliado: a <b>Casa Garimpada</b> pode receber comissão, sem custo extra para você.<br>
-  Preço, frete e estoque são os da Shopee no momento da compra.
+  <div class="selo-seguro">
+    <span class="cadeado" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+    </span>
+    <div>
+      <b>Site protegido</b>
+      <span>Conexão segura. A compra e o pagamento acontecem na Shopee.</span>
+    </div>
+  </div>
 </footer>
 
 <button class="subir" id="subir" type="button" aria-label="Voltar para o topo">↑</button>
@@ -354,13 +346,12 @@
   'use strict';
 
   var el = function (id) { return document.getElementById(id); };
-  var cardsEl = el('cards'), molduraEl = el('moldura'), avisoEl = el('aviso'), filtrosEl = el('filtros'), contagemEl = el('contagem');
+  var cardsEl = el('cards'), avisoEl = el('aviso'), filtrosEl = el('filtros'), contagemEl = el('contagem');
   var buscaEl = el('busca'), input = el('numero'), inputTopo = el('numero-topo');
-  var verTodosEl = el('ver-todos'), setaEsq = el('seta-esq'), setaDir = el('seta-dir');
   var produtos = [];
   var categoriaAtiva = 'Todos';
-  var gradeAberta = false;
   var numeroNovo = null;
+  var numeroMaisVendido = null;
 
   // Só aceita links da Shopee: um erro no JSON nunca vira link para outro site.
   var linkSeguro = function (url) {
@@ -416,11 +407,12 @@
     num.className = 'num';
     num.textContent = 'Nº ' + p.numero;
     fotoLink.append(img, num);
-    if (p.numero === numeroNovo) {
-      var novo = document.createElement('span');
-      novo.className = 'novo';
-      novo.textContent = 'Novo';
-      fotoLink.appendChild(novo);
+    var etiquetaTexto = p.numero === numeroNovo ? 'Novo' : (p.numero === numeroMaisVendido ? 'Mais vendido' : '');
+    if (etiquetaTexto) {
+      var etiqueta = document.createElement('span');
+      etiqueta.className = 'etiqueta';
+      etiqueta.textContent = etiquetaTexto;
+      fotoLink.appendChild(etiqueta);
     }
 
     var whats = document.createElement('a');
@@ -485,7 +477,7 @@
       cardsEl.appendChild(v);
     }
     lista.forEach(function (p) { var c = criarCard(p); if (c) cardsEl.appendChild(c); });
-    contagemEl.textContent = lista.length ? lista.length + (lista.length === 1 ? ' achadinho' : ' achadinhos') + ' · mais novos primeiro' : '';
+    contagemEl.textContent = lista.length ? lista.length + (lista.length === 1 ? ' achadinho' : ' achadinhos') : '';
   };
 
   var desenharFiltros = function () {
@@ -509,14 +501,6 @@
     });
   };
 
-  var rolarParaCentro = function (alvo) {
-    if (gradeAberta) return;
-    var trilha = cardsEl.getBoundingClientRect();
-    var carta = alvo.getBoundingClientRect();
-    var destino = cardsEl.scrollLeft + (carta.left - trilha.left) - (trilha.width - carta.width) / 2;
-    cardsEl.scrollTo({ left: Math.max(0, destino), behavior: 'smooth' });
-  };
-
   var irPara = function (texto) {
     var n = parseInt(String(texto).replace(/\D/g, ''), 10);
     document.querySelectorAll('.card.destaque').forEach(function (c) { c.classList.remove('destaque'); });
@@ -530,7 +514,6 @@
     if (!alvo) { mostrarAviso('Não achamos o Nº ' + n + '. Confira o número no vídeo ou veja todos os achadinhos abaixo.'); return; }
     mostrarAviso('Achamos! É só tocar no botão laranja do Nº ' + n + '.', true);
     alvo.classList.add('destaque');
-    rolarParaCentro(alvo);
     // Desconta a altura da caixa de busca fixa para o número do produto não ficar escondido.
     var folga = buscaEl.offsetHeight + 24;
     window.scrollTo({ top: alvo.getBoundingClientRect().top + window.scrollY - folga, behavior: 'smooth' });
@@ -559,22 +542,6 @@
     input.focus({ preventScroll: true });
     buscaEl.scrollIntoView({ block: 'center', behavior: 'smooth' });
   });
-
-  verTodosEl.addEventListener('click', function () {
-    gradeAberta = !gradeAberta;
-    cardsEl.classList.toggle('grade', gradeAberta);
-    molduraEl.classList.toggle('modo-grade', gradeAberta);
-    verTodosEl.textContent = gradeAberta ? 'Ver menos' : 'Ver todos';
-    verTodosEl.setAttribute('aria-expanded', String(gradeAberta));
-    if (!gradeAberta) cardsEl.scrollLeft = 0;
-  });
-
-  var passo = function () {
-    var c = cardsEl.querySelector('.card');
-    return c ? c.getBoundingClientRect().width + 14 : 280;
-  };
-  setaEsq.addEventListener('click', function () { cardsEl.scrollBy({ left: -passo() * 2, behavior: 'smooth' }); });
-  setaDir.addEventListener('click', function () { cardsEl.scrollBy({ left: passo() * 2, behavior: 'smooth' }); });
 
   var subir = el('subir');
   window.addEventListener('scroll', function () { subir.classList.toggle('on', window.scrollY > 900); }, { passive: true });
@@ -611,6 +578,12 @@
         var maisRecente = Math.max.apply(null, datas);
         var novo = produtos.find(function (p) { return Date.parse(p.data) === maisRecente; });
         numeroNovo = novo ? novo.numero : null;
+      }
+
+      // Selo "Mais vendido" só aparece se o JSON tiver vendidos e houver um líder claro.
+      var comVendas = produtos.filter(function (p) { return Number.isFinite(p.vendidos) && p.vendidos > 0; });
+      if (comVendas.length) {
+        numeroMaisVendido = comVendas.reduce(function (a, b) { return b.vendidos > a.vendidos ? b : a; }).numero;
       }
 
       porImagem('hero-foto', produtos.find(function (p) { return p.numero === 5; }) || produtos.find(function (p) { return p.numero === 2; }) || produtos[0]);
