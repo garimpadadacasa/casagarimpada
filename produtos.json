@@ -1,0 +1,62 @@
+[
+ {
+  "numero": 1,
+  "nome": "Utensílios de silicone para cozinha com cabo de madeira",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m2crqyduh5dd37.webp",
+  "link": "https://s.shopee.com.br/qllP1g7eC",
+  "categoria": "Utensílios",
+  "data": "2026-12-11",
+  "nota": 4.7,
+  "vendidos": 50000
+ },
+ {
+  "numero": 2,
+  "nome": "Organizador de geladeira transparente empilhável",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mejg4d7386wwf4.webp",
+  "link": "https://s.shopee.com.br/40inAmix0q",
+  "categoria": "Cozinha",
+  "data": "2026-12-11",
+  "nota": 5.0,
+  "vendidos": 20000
+ },
+ {
+  "numero": 3,
+  "nome": "Colmeia organizadora de gavetas com 12 peças",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134201-820lo-mqxfzuzat1qd23.webp",
+  "link": "https://s.shopee.com.br/8KrmLYYegj",
+  "categoria": "Organização",
+  "data": "2026-12-11",
+  "nota": 4.9,
+  "vendidos": 8000
+ },
+ {
+  "numero": 4,
+  "nome": "Potes herméticos de vidro para marmita com micro-ondas",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820me-mtoomzh1ksu9b7.webp",
+  "link": "https://s.shopee.com.br/115BbJSlDn",
+  "categoria": "Cozinha",
+  "data": "2026-12-11",
+  "nota": 5.0,
+  "vendidos": 8000
+ },
+ {
+  "numero": 5,
+  "nome": "Porta temperos giratório em inox com 12 potes de vidro",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820ls-mu0r4v7y1p8h3b.webp",
+  "link": "https://s.shopee.com.br/8KrmLYyz6D",
+  "categoria": "Cozinha",
+  "data": "2026-12-11",
+  "nota": 4.9,
+  "vendidos": 10000
+ },
+ {
+  "numero": 6,
+  "nome": "Porta ovos de geladeira com capacidade para 32 ovos",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lm-mv65f5f1huyo50.webp",
+  "link": "https://s.shopee.com.br/20xin8C1Nr",
+  "categoria": "Cozinha",
+  "data": "2026-12-12",
+  "nota": 4.8,
+  "vendidos": 7000
+ }
+]
