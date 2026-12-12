@@ -59,7 +59,16 @@
 
   /* Destaque em blocos (estilo vitrine) */
   .destaque-hero{max-width:980px;margin:0 auto;padding:14px 14px 0;display:grid;grid-template-columns:1fr;gap:10px}
-  @media (min-width:640px){.destaque-hero{grid-template-columns:2fr 1fr 1fr;height:260px}}
+  @media (min-width:640px){.destaque-hero{grid-template-columns:2fr 1fr;height:300px}}
+  .destaque-hero{border-radius:24px;margin-top:14px;overflow:hidden}
+  .cards{grid-auto-flow:column;grid-auto-columns:70%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  .card{scroll-snap-align:start}
+  @media (min-width:640px){.cards{grid-auto-columns:calc((100% - 32px)/3)}}
+  @media (min-width:940px){.cards{grid-template-columns:none;grid-auto-columns:calc((100% - 32px)/3)}}
+  .selo-pill{position:absolute;right:12px;top:14px;background:rgba(255,255,255,.9);color:var(--marrom);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--borda)}
+  .comprar{min-height:46px;font-size:17px;border-radius:999px;box-shadow:none}
+  .comprar:active{transform:scale(.98)}
   .hero-bloco{border-radius:var(--raio);padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:var(--salvia)}
   .hero-grande{background:var(--marrom);color:var(--creme)}
   .hero-grande h2{margin:0;font-size:26px;line-height:1.15;font-weight:850}
@@ -151,10 +160,6 @@
   <div class="hero-bloco hero-tile">
     <strong>Nº</strong>
     <span>Digite o número do vídeo</span>
-  </div>
-  <div class="hero-bloco hero-tile hero-escuro">
-    <strong>2 passos</strong>
-    <span>Digite o número. Toque em Comprar.</span>
   </div>
 </section>
 
