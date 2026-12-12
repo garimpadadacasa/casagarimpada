@@ -28,6 +28,7 @@
   a{color:inherit}
   .container{max-width:1180px;margin:0 auto;padding:0 16px}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .icone{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
   :focus-visible{outline:3px solid var(--marrom);outline-offset:3px}
 
   /* Cabecalho */
@@ -102,6 +103,7 @@
   .secao{max-width:1180px;margin:22px auto 0;padding:0 16px}
   .secao-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px}
   .secao-eyebrow{margin:0 0 4px;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--cinza-2)}
+  .secao-eyebrow .icone-eyebrow{width:13px;height:13px;vertical-align:-2px}
   .secao h2{margin:0;font-size:clamp(26px,4.2vw,38px);line-height:1.08;font-weight:800;letter-spacing:-1px}
   .secao h2 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;color:#7C5A28}
   .filtros{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:none}
@@ -132,6 +134,7 @@
   .cat{font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--cinza-2)}
   .nome{margin:0;font-size:17px;line-height:1.32;font-weight:700;min-height:44px}
   .prova{margin:0;font-size:14px;color:var(--cinza)}
+  .prova .icone-nota{width:14px;height:14px;color:var(--dourado);fill:var(--dourado);stroke:var(--dourado);vertical-align:-2px}
   .prova strong{color:var(--marrom)}
   .acoes{margin-top:auto;display:flex;gap:8px;align-items:center}
   .comprar{flex:1;min-height:50px;padding:0 10px;border-radius:999px;background:var(--laranja);color:#fff;text-decoration:none;
@@ -167,18 +170,21 @@
   .confianca p{margin:0;padding:14px 0;display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45;color:var(--cinza)}
   .confianca p + p{border-top:1px solid var(--borda)}
   .confianca b{color:var(--marrom)}
-  .confianca i{font-style:normal;font-size:22px;line-height:1.2}
+  .icone-confianca{flex:none;width:38px;height:38px;border-radius:50%;background:#E7EDE1;color:var(--marrom);
+    display:flex;align-items:center;justify-content:center}
+  .icone-confianca .icone{width:19px;height:19px}
   footer{padding:30px 18px 44px}
   .selo-seguro{max-width:540px;margin:0 auto;display:flex;align-items:center;gap:12px;text-align:left;
     background:var(--papel);border:1px solid var(--borda);border-radius:16px;padding:14px 18px}
   .cadeado{flex:none;width:40px;height:40px;border-radius:50%;background:var(--creme);color:var(--marrom);
     display:flex;align-items:center;justify-content:center}
-  .cadeado svg{width:20px;height:20px}
+  .cadeado .icone{width:20px;height:20px}
   .selo-seguro b{display:block;font-size:14px;color:var(--marrom)}
   .selo-seguro span{display:block;font-size:12.5px;line-height:1.35;color:var(--cinza)}
   .subir{position:fixed;right:16px;bottom:18px;width:52px;height:52px;border-radius:50%;border:0;background:var(--marrom);
-    color:#fff;font-size:22px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:none;cursor:pointer;z-index:15}
-  .subir.on{display:block}
+    color:#fff;display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;z-index:15}
+  .subir .icone{width:22px;height:22px}
+  .subir.on{display:flex}
 
   @media (min-width:820px){
     .hero-caixa{min-height:560px}
@@ -226,6 +232,20 @@
 </head>
 <body>
 
+<!-- Ícones: Lucide (https://lucide.dev) - Copyright (c) 2022 Lucide Contributors - Licença ISC -->
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></symbol>
+</svg>
+
 <header class="cabecalho">
   <div class="container">
     <nav class="menu" aria-label="Menu">
@@ -243,11 +263,11 @@
         <label class="sr" for="numero-topo">Número do produto</label>
         <input id="numero-topo" inputmode="numeric" pattern="[0-9]*" maxlength="5" placeholder="Buscar Nº">
         <button type="submit" aria-label="Buscar número">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+          <svg class="icone" aria-hidden="true"><use href="#i-search"></use></svg>
         </button>
       </form>
       <button class="abrir-busca" id="abrir-busca" type="button" aria-label="Buscar por número">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <svg class="icone" aria-hidden="true"><use href="#i-search"></use></svg>
         <span>Buscar Nº</span>
       </button>
     </div>
@@ -262,7 +282,7 @@
       <h1>Achadinhos de casa e cozinha <em>escolhidos a dedo</em></h1>
       <p>Viu no vídeo? Digite o número do produto e compre direto na Shopee, sem sair do caminho.</p>
       <div class="hero-acoes">
-        <a class="botao-ouro" href="#cards">Ver achadinhos <span aria-hidden="true">↓</span></a>
+        <a class="botao-ouro" href="#cards">Ver achadinhos <svg class="icone" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
         <a class="botao-vazio" href="#como">Como funciona</a>
       </div>
     </div>
@@ -294,7 +314,7 @@
   <section class="secao" aria-labelledby="titulo-produtos">
     <div class="secao-topo">
       <div>
-        <p class="secao-eyebrow">Seleção da casa ✦</p>
+        <p class="secao-eyebrow">Seleção da casa <svg class="icone icone-eyebrow" aria-hidden="true"><use href="#i-sparkles"></use></svg></p>
         <h2 id="titulo-produtos">Achadinhos <em>novos</em></h2>
       </div>
       <p class="contagem" id="contagem" aria-live="polite"></p>
@@ -314,23 +334,23 @@
         <small>Do vídeo para a sua casa</small>
         <h2>Cada achadinho tem um número.</h2>
         <p>Acha o seu, confere na Shopee e compra com a Garantia Shopee.</p>
-        <a class="botao-ouro" href="#busca" id="ir-busca">Buscar meu número</a>
+        <a class="botao-ouro" href="#busca" id="ir-busca"><svg class="icone" aria-hidden="true"><use href="#i-search"></use></svg> Buscar meu número</a>
       </div>
     </div>
   </div>
 
   <section class="confianca" id="como" aria-label="Como funciona">
-    <p><i>🛡️</i><span>A compra é feita <b>dentro da Shopee</b>, com a Garantia Shopee: o vendedor só recebe quando você confirma que o produto chegou.</span></p>
-    <p><i>📱</i><span>Se você tem o app da Shopee, o produto abre direto nele.</span></p>
-    <p><i>🔎</i><span>Cada produto é escolhido pelas avaliações e vendas de quem já comprou.</span></p>
-    <p><i>🤝</i><span>A <b>Casa Garimpada</b> pode receber comissão da Shopee, sem custo extra para você.</span></p>
+    <p><span class="icone-confianca" aria-hidden="true"><svg class="icone"><use href="#i-shield"></use></svg></span><span>A compra é feita <b>dentro da Shopee</b>, com a Garantia Shopee: o vendedor só recebe quando você confirma que o produto chegou.</span></p>
+    <p><span class="icone-confianca" aria-hidden="true"><svg class="icone"><use href="#i-phone"></use></svg></span><span>Se você tem o app da Shopee, o produto abre direto nele.</span></p>
+    <p><span class="icone-confianca" aria-hidden="true"><svg class="icone"><use href="#i-star"></use></svg></span><span>Cada produto é escolhido pelas avaliações e vendas de quem já comprou.</span></p>
+    <p><span class="icone-confianca" aria-hidden="true"><svg class="icone"><use href="#i-coins"></use></svg></span><span>A <b>Casa Garimpada</b> pode receber comissão da Shopee, sem custo extra para você.</span></p>
   </section>
 </main>
 
 <footer>
   <div class="selo-seguro">
     <span class="cadeado" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      <svg class="icone"><use href="#i-lock"></use></svg>
     </span>
     <div>
       <b>Site protegido</b>
@@ -339,7 +359,7 @@
   </div>
 </footer>
 
-<button class="subir" id="subir" type="button" aria-label="Voltar para o topo">↑</button>
+<button class="subir" id="subir" type="button" aria-label="Voltar para o topo"><svg class="icone" aria-hidden="true"><use href="#i-arrow-up"></use></svg></button>
 
 <script>
 (function () {
@@ -439,7 +459,7 @@
 
     // Prova social só aparece se o dado real existir no JSON.
     var partes = [];
-    if (Number.isFinite(p.nota) && p.nota > 0) partes.push('⭐ <strong>' + p.nota.toFixed(1).replace('.', ',') + '</strong>');
+    if (Number.isFinite(p.nota) && p.nota > 0) partes.push('<svg class="icone icone-nota" aria-hidden="true"><use href="#i-star"></use></svg> <strong>' + p.nota.toFixed(1).replace('.', ',') + '</strong>');
     var vend = formatarVendidos(p.vendidos);
     if (vend) partes.push(vend);
     if (partes.length) {
@@ -455,7 +475,7 @@
     botao.className = 'comprar';
     botao.href = link;
     botao.rel = 'nofollow sponsored noopener';
-    botao.textContent = 'Comprar na Shopee';
+    botao.innerHTML = '<svg class="icone" aria-hidden="true"><use href="#i-bag"></use></svg>Comprar na Shopee';
     acoes.appendChild(botao);
     info.appendChild(acoes);
 
@@ -473,7 +493,7 @@
     if (!lista.length) {
       var v = document.createElement('p');
       v.className = 'vazio';
-      v.textContent = produtos.length ? 'Nenhum produto nesta categoria ainda.' : 'Os achadinhos aparecem aqui em breve 🏠';
+      v.textContent = produtos.length ? 'Nenhum produto nesta categoria ainda.' : 'Os achadinhos aparecem aqui em breve.';
       cardsEl.appendChild(v);
     }
     lista.forEach(function (p) { var c = criarCard(p); if (c) cardsEl.appendChild(c); });
