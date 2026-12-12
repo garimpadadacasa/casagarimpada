@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Casa Garimpada · Achadinhos de casa e cozinha</title>
 <meta name="description" content="Viu no vídeo? Digite o número e compre direto na Shopee. Achadinhos de casa e cozinha garimpados.">
-<meta name="theme-color" content="#1F3A2E">
+<meta name="theme-color" content="#2B2420">
 <meta property="og:title" content="Casa Garimpada · Achadinhos de casa e cozinha">
 <meta property="og:description" content="Viu no vídeo? Digite o número e compre direto na Shopee.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F3A2E'/%3E%3Cpath d='M14 32 32 16l18 16v16a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2Z' fill='%23FFD23F'/%3E%3Crect x='27' y='36' width='10' height='14' rx='2' fill='%231F3A2E'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2420'/%3E%3Cpath d='M14 32 32 16l18 16v16a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2Z' fill='%23C7A24B'/%3E%3Crect x='27' y='36' width='10' height='14' rx='2' fill='%232B2420'/%3E%3C/svg%3E">
 <style>
   :root{
-    --verde:#1F3A2E; --verde-2:#2C5442; --verde-claro:#E4EEE7;
-    --creme:#FBF6EC; --papel:#FFFFFF; --borda:#E9E1D1;
+    --marrom:#2B2420; --dourado:#C7A24B; --salvia:#8FA58A; --madeira:#C9A27E;
+    --creme:#F3EDE3; --papel:#FFFFFF; --borda:#E9E1D1;
     --laranja:#EE4D2D; --laranja-2:#CF3A1D;
-    --amarelo:#FFD23F; --tinta:#1A1A1A; --cinza:#5B5B5B;
-    --raio:20px; --sombra:0 8px 24px rgba(31,58,46,.08);
+    --tinta:#2B2420; --cinza:#5B5B5B;
+    --raio:20px; --sombra:0 8px 24px rgba(43,36,32,.08);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -28,14 +28,14 @@
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
   /* Topo */
-  .topo{background:var(--verde);color:#fff;padding:26px 20px 64px;text-align:center;position:relative;overflow:hidden}
+  .topo{background:var(--marrom);color:#fff;padding:26px 20px 64px;text-align:center;position:relative;overflow:hidden}
   .topo::after{content:"";position:absolute;inset:auto -40px -60px auto;width:220px;height:220px;border-radius:50%;
-    background:rgba(255,210,63,.10)}
+    background:rgba(199,162,75,.14)}
   .logo{display:inline-flex;align-items:center;gap:10px;font-size:25px;font-weight:850;letter-spacing:-.2px}
-  .logo svg{width:38px;height:38px;flex:none}
-  .logo b{color:var(--amarelo)}
+  .logo svg{width:48px;height:48px;flex:none;border-radius:12px}
+  .logo b{color:var(--dourado)}
   .chamada{margin:14px auto 0;font-size:22px;line-height:1.25;font-weight:800;max-width:320px}
-  .chamada span{background:var(--amarelo);color:var(--tinta);padding:0 6px;border-radius:6px}
+  .chamada span{background:var(--dourado);color:var(--tinta);padding:0 6px;border-radius:6px}
 
   main{max-width:980px;margin:0 auto;padding:0 14px 40px}
 
@@ -48,27 +48,27 @@
   .campo span{position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:900;color:var(--cinza)}
   .busca input{width:100%;font-size:30px;font-weight:900;padding:12px 12px 12px 52px;border-radius:14px;
     border:2px solid var(--borda);background:#fff;color:var(--tinta);letter-spacing:1px}
-  .busca input::placeholder{color:#B7B0A2;font-weight:700}
-  .busca input:focus{outline:none;border-color:var(--verde-2);box-shadow:0 0 0 4px var(--verde-claro)}
+  .busca input::placeholder{color:#8A8277;font-weight:700}
+  .busca input:focus{outline:none;border-color:var(--marrom);box-shadow:0 0 0 4px var(--salvia)}
   .busca button{min-width:96px;font-size:19px;font-weight:850;border:0;border-radius:14px;
-    background:var(--verde);color:#fff;cursor:pointer}
+    background:var(--marrom);color:#fff;cursor:pointer}
   .busca button:active{transform:scale(.97)}
   .aviso{display:none;margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#FFF3D6;border:1px solid #F1D38A;
     font-size:17px;line-height:1.35}
-  .aviso.ok{background:var(--verde-claro);border-color:#BFD6C6}
+  .aviso.ok{background:var(--salvia);border-color:#BFD6C6}
 
   /* Passo a passo */
-  .passos{max-width:560px;margin:0 auto 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .passo{background:var(--papel);border:1px solid var(--borda);border-radius:16px;padding:12px 8px;text-align:center;font-size:15px;line-height:1.3;font-weight:600}
+  .passos{max-width:560px;margin:0 auto 18px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  .passo{background:var(--salvia);border-radius:16px;padding:12px 8px;text-align:center;font-size:15px;line-height:1.3;font-weight:700;color:var(--tinta)}
   .passo b{display:flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 auto 6px;border-radius:50%;
-    background:var(--amarelo);font-size:16px;font-weight:900}
+    background:var(--marrom);color:var(--dourado);font-size:16px;font-weight:900}
 
   /* Filtros */
   .filtros{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none;max-width:980px}
   .filtros::-webkit-scrollbar{display:none}
   .chip{flex:none;border:1.5px solid var(--borda);background:var(--papel);color:var(--tinta);border-radius:999px;
     padding:10px 16px;font-size:16px;font-weight:700;cursor:pointer}
-  .chip[aria-pressed="true"]{background:var(--verde);border-color:var(--verde);color:#fff}
+  .chip[aria-pressed="true"]{background:var(--marrom);border-color:var(--marrom);color:#fff}
   .contagem{color:var(--cinza);font-size:15px;margin:0 2px 12px}
 
   /* Cards */
@@ -77,15 +77,15 @@
   @media (min-width:940px){.cards{grid-template-columns:1fr 1fr 1fr}}
   .card{background:var(--papel);border-radius:var(--raio);overflow:hidden;border:1px solid var(--borda);
     box-shadow:var(--sombra);scroll-margin-top:190px;display:flex;flex-direction:column;transition:box-shadow .2s}
-  .card.destaque{box-shadow:0 0 0 5px var(--amarelo),var(--sombra)}
+  .card.destaque{box-shadow:0 0 0 5px var(--dourado),var(--sombra)}
   .foto{position:relative;display:block;aspect-ratio:1/1;background:#EFE8DA}
   .foto img{width:100%;height:100%;object-fit:cover}
-  .num{position:absolute;left:12px;top:12px;background:var(--amarelo);color:var(--tinta);font-weight:950;
-    font-size:28px;line-height:1;padding:9px 14px;border-radius:14px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
-  .novo{position:absolute;right:12px;top:14px;background:var(--verde);color:#fff;font-size:14px;font-weight:800;
+  .num{position:absolute;left:12px;top:12px;background:var(--dourado);color:var(--tinta);font-weight:950;
+    font-size:28px;line-height:1;height:46px;display:flex;align-items:center;padding:0 14px;border-radius:14px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+  .novo{position:absolute;right:12px;top:14px;background:var(--marrom);color:#fff;font-size:14px;font-weight:800;
     padding:6px 10px;border-radius:999px}
-  .info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
-  .cat{font-size:14px;font-weight:700;color:var(--verde-2);text-transform:uppercase;letter-spacing:.5px}
+  .info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1;border-top:3px solid var(--madeira)}
+  .cat{font-size:14px;font-weight:700;color:var(--marrom);text-transform:uppercase;letter-spacing:.5px}
   .nome{font-size:19px;font-weight:750;line-height:1.3;margin:0}
   .prova{font-size:16px;color:var(--cinza);margin:0}
   .prova strong{color:var(--tinta)}
@@ -110,7 +110,7 @@
   .confianca p{margin:0;display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.4}
   .confianca i{font-style:normal;font-size:22px;line-height:1}
   footer{text-align:center;color:var(--cinza);font-size:14px;padding:22px 18px 40px;line-height:1.5}
-  .subir{position:fixed;right:16px;bottom:18px;width:54px;height:54px;border-radius:50%;border:0;background:var(--verde);
+  .subir{position:fixed;right:16px;bottom:18px;width:54px;height:54px;border-radius:50%;border:0;background:var(--marrom);
     color:#fff;font-size:24px;box-shadow:0 6px 18px rgba(0,0,0,.25);display:none;cursor:pointer}
   .subir.on{display:block}
   :focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
@@ -119,7 +119,7 @@
 <body>
 <header class="topo">
   <div class="logo" aria-label="Casa Garimpada">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FFD23F"/><path d="M14 32 32 16l18 16v16a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2Z" fill="#1F3A2E"/><rect x="27" y="36" width="10" height="14" rx="2" fill="#FFD23F"/></svg>
+    <svg width="48" height="48" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="180" fill="#2B2420"/><path d="M524.926 551.227H424.784C424.074 542.941 422.18 535.425 419.102 528.678C416.143 521.93 412 516.13 406.673 511.277C401.465 506.305 395.132 502.518 387.675 499.913C380.217 497.191 371.754 495.83 362.284 495.83C345.712 495.83 331.685 499.854 320.203 507.903C308.839 515.953 300.198 527.494 294.28 542.527C288.48 557.56 285.58 575.612 285.58 596.682C285.58 618.936 288.539 637.579 294.457 652.612C300.494 667.527 309.195 678.772 320.558 686.348C331.922 693.805 345.594 697.534 361.574 697.534C370.688 697.534 378.856 696.41 386.077 694.161C393.297 691.793 399.571 688.419 404.898 684.04C410.224 679.66 414.545 674.393 417.859 668.237C421.292 661.964 423.6 654.92 424.784 647.108L524.926 647.818C523.742 663.206 519.422 678.891 511.965 694.871C504.507 710.732 493.913 725.411 480.182 738.905C466.569 752.281 449.701 763.053 429.578 771.22C409.455 779.388 386.077 783.472 359.443 783.472C326.062 783.472 296.115 776.31 269.599 761.987C243.203 747.664 222.31 726.594 206.922 698.777C191.652 670.96 184.017 636.928 184.017 596.682C184.017 556.199 191.83 522.108 207.455 494.409C223.08 466.592 244.15 445.581 270.665 431.376C297.18 417.053 326.773 409.892 359.443 409.892C382.407 409.892 403.536 413.029 422.831 419.303C442.125 425.576 459.053 434.75 473.612 446.824C488.172 458.779 499.891 473.517 508.768 491.036C517.646 508.554 523.032 528.618 524.926 551.227ZM790.865 534.892C789.327 528.618 786.9 523.114 783.586 518.379C780.271 513.526 776.128 509.442 771.157 506.128C766.303 502.695 760.622 500.15 754.111 498.493C747.719 496.717 740.676 495.83 732.982 495.83C716.41 495.83 702.265 499.795 690.546 507.726C678.945 515.657 670.068 527.08 663.912 541.994C657.875 556.909 654.857 574.902 654.857 595.972C654.857 617.278 657.757 635.508 663.557 650.659C669.357 665.811 677.998 677.411 689.48 685.46C700.962 693.509 715.226 697.534 732.272 697.534C747.305 697.534 759.793 695.344 769.736 690.964C779.798 686.585 787.314 680.37 792.286 672.321C797.257 664.272 799.743 654.802 799.743 643.912L816.789 645.688H733.692V575.375H894.914V625.801C894.914 658.945 887.871 687.295 873.784 710.851C859.817 734.288 840.522 752.281 815.901 764.828C791.398 777.257 763.285 783.472 731.561 783.472C696.168 783.472 665.096 775.955 638.344 760.922C611.592 745.889 590.7 724.464 575.667 696.646C560.752 668.829 553.294 635.744 553.294 597.392C553.294 567.326 557.852 540.692 566.966 517.491C576.199 494.291 588.983 474.7 605.319 458.72C621.654 442.622 640.534 430.489 661.959 422.321C683.384 414.035 706.348 409.892 730.851 409.892C752.395 409.892 772.4 412.97 790.865 419.125C809.45 425.162 825.844 433.803 840.049 445.048C854.372 456.175 865.913 469.374 874.672 484.643C883.432 499.913 888.758 516.663 890.652 534.892H790.865Z" fill="#C7A24B"/><path d="M191.5 322.5L540 200.5L888.5 322.5H191.5Z" fill="#C7A24B" stroke="#C7A24B" stroke-width="28" stroke-linejoin="round"/></svg>
     <span>Casa <b>Garimpada</b></span>
   </div>
   <p class="chamada">Viu no vídeo? Digite o <span>número</span> e compre na Shopee</p>
@@ -138,9 +138,8 @@
   </form>
 
   <div class="passos" aria-label="Como comprar">
-    <div class="passo"><b>1</b>Digite o número do vídeo</div>
-    <div class="passo"><b>2</b>Toque em Comprar</div>
-    <div class="passo"><b>3</b>Compre na Shopee</div>
+    <div class="passo"><b>1</b>Digite o número.</div>
+    <div class="passo"><b>2</b>Toque em Comprar.</div>
   </div>
 
   <nav class="filtros" id="filtros" aria-label="Filtrar por categoria"></nav>
