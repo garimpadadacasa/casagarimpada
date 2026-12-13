@@ -273,5 +273,49 @@
   "nota": 4.7,
   "vendidos": 30000,
   "preco": 23.49
+ },
+ {
+  "numero": 26,
+  "nome": "Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820ld-mso4uf7pu0p11c.webp",
+  "link": "https://s.shopee.com.br/7Afrd4hPsx",
+  "categoria": "Utensílios",
+  "data": "2026-12-13",
+  "nota": 4.8,
+  "vendidos": 20000,
+  "preco": 44.51
+ },
+ {
+  "numero": 27,
+  "nome": "Kit Potes de Vidro Herméticos Tampa Bambu para Mantimentos Grãos Café Resistente Zelvi",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lj-mvhu54mlmr5v0c.webp",
+  "link": "https://s.shopee.com.br/4qHwqoXxdq",
+  "categoria": "Utensílios",
+  "data": "2026-12-13",
+  "nota": 5,
+  "vendidos": 5000,
+  "preco": 72.99
+ },
+ {
+  "numero": 28,
+  "nome": "Kit 5 Tigelas de Vidro Redondas Tampas Herméticas Potes Cozinha e Armazenamento",
+  "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-8258o-mvfb9cl2ty4pc4.webp",
+  "link": "https://s.shopee.com.br/8AYOoxtzqc",
+  "categoria": "Utensílios",
+  "data": "2026-12-13",
+  "nota": 4.7,
+  "vendidos": 4000,
+  "preco": 89.9
+ },
+ {
+  "numero": 29,
+  "nome": "Prateleira de Parede Industrial com Grade 20x60cm Organizadora Decorativa para Cozinha e Lavanderia",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mfv3eojzuo0006.webp",
+  "link": "https://s.shopee.com.br/3LT948OJcP",
+  "categoria": "Utensílios",
+  "data": "2026-12-13",
+  "nota": 4.9,
+  "vendidos": 206,
+  "preco": 89.99
  }
 ]
