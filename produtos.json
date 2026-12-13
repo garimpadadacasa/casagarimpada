@@ -405,5 +405,49 @@
   "nota": 4.9,
   "vendidos": 10000,
   "preco": 79.9
+ },
+ {
+  "numero": 38,
+  "nome": "Prateleira com cantos arredondados e suporte invisível para quarto, cozinha, banheiro e escritório",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820m0-mrtgho5tf7d35d.webp",
+  "link": "https://s.shopee.com.br/8po6O79z1g",
+  "categoria": "Organização",
+  "data": "2026-12-13",
+  "nota": 4.9,
+  "vendidos": 7000,
+  "preco": 62.23
+ },
+ {
+  "numero": 39,
+  "nome": "Kit 3 Unidades Cabideiro de Parede Arara para Roupas",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lz-moitoh5a7o5f03.webp",
+  "link": "https://s.shopee.com.br/50bNp6AhuK",
+  "categoria": "Organização",
+  "data": "2026-12-13",
+  "nota": 4.8,
+  "vendidos": 10000,
+  "preco": 81.9
+ },
+ {
+  "numero": 40,
+  "nome": "Arara de Parede Dourada 1,20 m",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-max5mpddiwah98.webp",
+  "link": "https://s.shopee.com.br/LpYGYA49k",
+  "categoria": "Organização",
+  "data": "2026-12-13",
+  "nota": 4.9,
+  "vendidos": 5000,
+  "preco": 49.9
+ },
+ {
+  "numero": 41,
+  "nome": "Arara Cabideiro IBOX de Parede Preto em Aço 70 cm",
+  "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lr-mtfmb684zgu9fe.webp",
+  "link": "https://s.shopee.com.br/3LT9q5bq3E",
+  "categoria": "Organização",
+  "data": "2026-12-13",
+  "nota": 4.9,
+  "vendidos": 461,
+  "preco": 23
  }
 ]
